@@ -3,6 +3,15 @@
 **Audit any AI agent skill for malware, trojans and viruses before you install it.**
 **安装任何 AI 技能前，先审一遍有没有木马病毒恶意程序。**
 
+## Support / 支持作者
+
+SkillGuard is free and open source. If it helped you avoid a malicious skill, you can buy the author a coffee — completely voluntary, thank you!
+SkillGuard 免费开源。如果它帮你避开了一个带毒的技能，欢迎请作者喝杯咖啡，完全自愿，感谢支持！
+
+| Alipay / 支付宝 | WeChat Pay / 微信支付 |
+| :---: | :---: |
+| <img src="./alipay-qr.jpg" alt="Alipay QR code" width="180"> | <img src="./wechat-pay-qr.jpg" alt="WeChat Pay QR code" width="180"> |
+
 ## What it does / 这是干什么的
 
 Many skills on GitHub / skills.sh now hide credential stealers, cookie/wallet theft, keyloggers, miners, ransomware, reverse shells, download-and-execute payloads, obfuscated code and hidden prompt injection. This skill makes your agent audit first, install later:
@@ -30,18 +39,10 @@ Then tell your agent: *"Audit this skill before installing: <repo URL>"*
 然后对助手说：「装这个 skill 前先按安全审计查一遍：<仓库地址>」
 
 ## Files / 文件
+
 - `SKILL.md` — the skill itself / 技能本体
 - `README.md` — this file
 - `LICENSE` — MIT
-
-## Support / 支持作者
-
-SkillGuard is free and open source. If it helped you avoid a malicious skill, you can buy the author a coffee — completely voluntary, thank you!
-SkillGuard 免费开源。如果它帮你避开了一个带毒的技能，欢迎请作者喝杯咖啡，完全自愿，感谢支持！
-
-| Alipay / 支付宝 | WeChat Pay / 微信支付 |
-| :---: | :---: |
-| <img src="./alipay-qr.jpg" alt="Alipay QR code" width="260"> | <img src="./wechat-pay-qr.jpg" alt="WeChat Pay QR code" width="260"> |
 
 ## License
 MIT — free to use, copy, and modify.
