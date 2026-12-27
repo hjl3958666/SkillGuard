@@ -1,3 +1,8 @@
+---
+name: skillguard
+description: Audit AI agent skills for malware, trojans, viruses and malicious code before installing. 安装技能前先查病毒木马，先审后装。
+---
+
 # Skill Security Audit（技能安全审计：先审后装，查任何木马病毒恶意程序）
 
 Audit any external agent skill for malware, trojans, viruses and malicious code before installing it. Read it fully, scan it, score the risk, then decide.
@@ -86,3 +91,8 @@ find <dir> -type f \( -iname '*.exe' -o -iname '*.dll' -o -iname '*.jar' -o -ina
 ## 9. 安装规矩 / Install rules
 - 用户批准才安装，批准只对审过的版本（哈希）有效；换版本重新审。
 - 装完验证能被找到，回报审了什么、风险分、结论、装在哪、没测什么；结论与哈希留档对照更新。
+---
+name: skillguard
+description: Audit AI agent skills for malware, trojans, viruses and malicious code before installing. 安装技能前先查病毒木马，先审后装。
+
+
